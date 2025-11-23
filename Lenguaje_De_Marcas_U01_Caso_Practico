@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Archivo: producto.xml
+    Este documento XML incluye una DTD interna (entre corchetes [])
+    para validar la estructura del documento según las reglas indicadas en el ejercicio.
+    Los comentarios explican cada sección.
+-->
+<!DOCTYPE producto [
+    <!-- 
+        Definición DTD interna:
+        Se define el elemento raíz 'producto' que debe contener
+        exactamente los siguientes elementos hijos: nombre, id, descripcion, precio y categoria (en ese orden).
+    -->
+    <!ELEMENT producto (nombre, id, descripcion, precio, categoria)>
+    <!-- 
+        Los siguientes elementos contendrán solo texto (#PCDATA).
+        Se definen como elementos hoja sin hijos adicionales.
+    -->
+    <!ELEMENT nombre (#PCDATA)>
+    <!ELEMENT id (#PCDATA)>
+    <!ELEMENT descripcion (#PCDATA)>
+    <!ELEMENT precio (#PCDATA)>
+    <!ELEMENT categoria (#PCDATA)>
+]>
+<producto>
+    <!-- Nombre comercial del producto -->
+    <nombre>Altavoz Bluetooth</nombre>
+    <!-- Identificador único o referencia -->
+    <id>ABT-1234</id>
+    <!-- Descripción breve del artículo -->
+    <descripcion>Altavoz portátil con conexión inalámbrica.</descripcion>
+    <!-- Precio en euros o la moneda adoptada -->
+    <precio>49.99</precio>
+    <!-- Categoría del producto en el catálogo -->
+    <categoria>Electrónica</categoria>
+</producto>
