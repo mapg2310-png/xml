@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curso>
+    <nombre>Lenguaje de Marcas</nombre>
+    <centro>Euroformac</centro>
+    <modulos>
+        <modulo>
+            <nombre>Base de Datos</nombre>
+            <horas>3</horas>
+        </modulo>
+        <modulo>
+            <nombre>Programación</nombre>
+            <horas>3</horas>
+        </modulo>
+    </modulos>
+</curso>
